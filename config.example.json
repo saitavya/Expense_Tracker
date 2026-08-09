@@ -1,0 +1,18 @@
+{
+  "telegram_token": "PASTE_YOUR_BOTFATHER_TOKEN_HERE",
+  "currency": "₹",
+  "monthlyBudget": 40000,
+  "budgets": {
+    "travel": 3000,
+    "food": 6000,
+    "groceries": 5000,
+    "clothes": 2500,
+    "rent": 15000,
+    "bills": 3000,
+    "luxuries": 2500,
+    "investments": 5000,
+    "health": 2000,
+    "education": 1000,
+    "other": 1000
+  }
+}
